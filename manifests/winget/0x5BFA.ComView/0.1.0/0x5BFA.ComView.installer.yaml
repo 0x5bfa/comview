@@ -1,17 +1,21 @@
 # yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.12.0.schema.json
 PackageIdentifier: 0x5BFA.ComView
 PackageVersion: 0.1.0
-InstallerType: zip
-NestedInstallerType: portable
+Platform:
+- Windows.Desktop
+MinimumOSVersion: 10.0.17763.0
+InstallerType: msix
+Scope: user
+InstallModes:
+- silent
+UpgradeBehavior: install
 Commands:
 - comview
 ReleaseDate: 2026-06-10
 Installers:
 - Architecture: x64
-  InstallerUrl: https://github.com/0x5bfa/comview/releases/download/v0.1.0/comview-0.1.0-win-x64.zip
-  InstallerSha256: 56D7FF3F1A449D32417F67E7AE82503BE18D9882AA7EC7F7B4ED2B2432A67538
-  NestedInstallerFiles:
-  - RelativeFilePath: comview.exe
-    PortableCommandAlias: comview
+  InstallerUrl: https://github.com/0x5bfa/comview/releases/download/v0.1.0/comview-0.1.0-win-x64.msix
+  InstallerSha256: 1D4B99D71F87F785F49E8D931DF5F441CA31FCCA77DACB972A17B3D90D6E6F06
+  SignatureSha256: 885E97C0DCBF7DD5B05A57F8C7CCAFA2B708B2627D9E83115F7D39A07862C499
 ManifestType: installer
 ManifestVersion: 1.12.0
