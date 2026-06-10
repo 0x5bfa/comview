@@ -1,0 +1,6 @@
+ComView is licensed under the GNU General Public License v3.0 or later.
+
+This repository includes and links against OleViewDotNet, which is licensed
+under the GNU General Public License v3.0 or later.
+
+See third_party/oleviewdotnet/LICENSE for the complete GPL-3.0 license text.

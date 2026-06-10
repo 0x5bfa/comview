@@ -1,0 +1,13 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/ComView/ComView.csproj" />
+  </Folder>
+  <Folder Name="/third_party/" />
+  <Folder Name="/third_party/oleviewdotnet/">
+    <Project Path="third_party/oleviewdotnet/OleViewDotNet/OleViewDotNet.csproj" />
+  </Folder>
+  <Folder Name="/third_party/oleviewdotnet/third_party/">
+    <Project Path="third_party/oleviewdotnet/third_party/Be.Windows.Forms.HexBox/Be.Windows.Forms.HexBox.csproj" />
+    <Project Path="third_party/oleviewdotnet/third_party/NtApiDotNet/NtApiDotNet.csproj" />
+  </Folder>
+</Solution>
